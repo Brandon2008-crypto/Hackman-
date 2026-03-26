@@ -23,7 +23,7 @@ async function run(e){
         if(cmd.startsWith("ai ")){
             let msg = cmd.replace("ai ","");
 
-            let res = await fetch("http://localhost:3000/api/ai", {
+            let res = await fetch("https://hacker-pro-ihf9.onrender.com", {
                 method: "POST",
                 headers: {"Content-Type":"application/json"},
                 body: JSON.stringify({message: msg})
